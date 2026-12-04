@@ -1,0 +1,6 @@
+{
+  "name": "YojanaSetu — AI Government Scheme Navigator",
+  "description": "Discover Maharashtra and Central Government welfare schemes you qualify for through an AI-powered voice conversation in Marathi or Hindi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
